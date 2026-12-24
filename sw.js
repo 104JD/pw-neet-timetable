@@ -1,5 +1,5 @@
 /* PW NEET Timetable offline cache (relative paths, GitHub Pages subpath safe). */
-const CACHE = "pw-neet-tt-v3";
+const CACHE = "pw-neet-tt-v4";
 const CORE = ["./", "./index.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
